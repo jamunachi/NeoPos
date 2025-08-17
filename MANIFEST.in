@@ -1,0 +1,7 @@
+recursive-include neopos_app *.py
+recursive-include neopos_app *.json
+recursive-include neopos_app *.md
+recursive-include neopos_app *.js
+recursive-include neopos_app *.html
+recursive-include neopos_app *.css
+# NOTE: Non-Frappe subprojects live under apps/ and services/ and are not packaged as Python.

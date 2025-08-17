@@ -1,0 +1,34 @@
+{
+  "doctype": "DocType",
+  "name": "NeoPoS Recipe Component",
+  "module": "NeoPoS",
+  "custom": 1,
+  "istable": 1,
+  "fields": [
+    {
+      "fieldname": "component_item",
+      "fieldtype": "Link",
+      "options": "Item",
+      "label": "Component Item",
+      "reqd": 1
+    },
+    {
+      "fieldname": "qty",
+      "fieldtype": "Float",
+      "label": "Qty",
+      "reqd": 1
+    },
+    {
+      "fieldname": "uom",
+      "fieldtype": "Link",
+      "options": "UOM",
+      "label": "UOM"
+    },
+    {
+      "fieldname": "waste_pct",
+      "fieldtype": "Percent",
+      "label": "Waste %",
+      "default": 0
+    }
+  ]
+}
