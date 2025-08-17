@@ -1,0 +1,8 @@
+:root{--color-bg:#0b1020;--color-text:#fff;--color-card:#111827;--color-primary:#6d28d9;--color-accent:#22d3ee}
+[data-theme="light"]{--color-bg:#f9fafb;--color-text:#0b1020;--color-card:#fff}
+[data-contrast="high"]{--color-text:#000}
+[data-preset="ocean"]{--color-primary:#0ea5e9;--color-accent:#22d3ee}
+[data-preset="grape"]{--color-primary:#7c3aed;--color-accent:#a78bfa}
+[data-preset="amber"]{--color-primary:#f59e0b;--color-accent:#fbbf24}
+[data-preset="forest"]{--color-primary:#10b981;--color-accent:#34d399}
+body{background:var(--color-bg);color:var(--color-text)} .card{background:var(--color-card);padding:12px;border-radius:12px} .btn{background:var(--color-primary);color:#fff;padding:6px 10px;border-radius:8px}

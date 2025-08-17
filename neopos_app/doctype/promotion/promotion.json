@@ -1,0 +1,43 @@
+{
+  "doctype": "DocType",
+  "name": "NeoPoS Promotion",
+  "module": "NeoPoS",
+  "custom": 1,
+  "fields": [
+    {
+      "fieldname": "name1",
+      "fieldtype": "Data",
+      "label": "Name",
+      "reqd": 1
+    },
+    {
+      "fieldname": "promotion_type",
+      "fieldtype": "Select",
+      "options": "BxGy\nCombo\nMixMatch",
+      "label": "Type",
+      "reqd": 1
+    },
+    {
+      "fieldname": "rules",
+      "fieldtype": "Long Text",
+      "label": "Rules (JSON)",
+      "reqd": 1
+    },
+    {
+      "fieldname": "enabled",
+      "fieldtype": "Check",
+      "label": "Enabled",
+      "default": 1
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Datetime",
+      "label": "Start At"
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Datetime",
+      "label": "End At"
+    }
+  ]
+}
